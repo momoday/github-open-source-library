@@ -17,7 +17,8 @@ python3 -m http.server 8000   # 然后打开 http://localhost:8000
 - `app.js` 全部前端逻辑：标签页、搜索（中英文关键词映射在 ZH_EN）、行业/判断/维护筛选、排序、卡片展开、协议红绿灯、爆款标题模板、复制写全文指令、localStorage 标记（key: ghol-marks）
 - `data.json` 数据快照，结构：{generatedAt, libraryNote, trending[], latest[], picks[], library[]}
 - `data/overrides.json` 人工大白话/判断覆盖，key 是 fullName，刷新数据时合并进去，不会被冲掉
-- `scripts/update-data.py` 抓 GitHub 公开 API + trending 页刷新 data.json；可选环境变量 GITHUB_TOKEN 提高限额
+- `scripts/update-data.py` 抓 GitHub 公开 API + trending 页刷新 data.json：5000 星以上全量（约一万三千个，按星星区间分段绕过搜索 1000 条上限）+ 稀缺行业低门槛补充；可选环境变量 GITHUB_TOKEN 提高限额
+- `.github/workflows/update-data.yml` 每天自动跑脚本刷新 data.json 并提交
 
 ## 数据字段（每条项目）
 

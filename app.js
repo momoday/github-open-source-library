@@ -42,7 +42,7 @@ function filtered(){
   let list=pool().slice();
   const q=$("q").value.trim().toLowerCase();
   if(q){const extra=[];for(const k in ZH_EN)if(q.includes(k))extra.push(...ZH_EN[k]);
-    list=list.filter(r=>{const hay=[r.fullName,r.description,r.plain,r.industry,r.language,(r.topics||[]).join(" ")].join(" ").toLowerCase();
+    list=list.filter(r=>{const hay=r._hay||(r._hay=[r.fullName,r.description,r.plain,r.industry,r.language,(r.topics||[]).join(" ")].join(" ").toLowerCase());
       return hay.includes(q)||extra.some(e=>hay.includes(e));});}
   if(industry)list=list.filter(r=>r.industry===industry);
   const v=$("verdict").value; if(v)list=list.filter(r=>r.verdict===v);
@@ -54,7 +54,7 @@ function filtered(){
   if(sort==="stars")list.sort((a,b)=>(b.stars||0)-(a.stars||0));
   else if(sort==="newest")list.sort((a,b)=>new Date(b.createdAt||0)-new Date(a.createdAt||0));
   else if(sort==="maintained")list.sort((a,b)=>new Date(b.pushedAt||0)-new Date(a.pushedAt||0));
-  else if(tab==="library"||tab==="pool")list.sort((a,b)=>score(b)-score(a));
+  else if(tab==="library"||tab==="pool")list.sort((a,b)=>(b._score??(b._score=score(b)))-(a._score??(a._score=score(a))));
   return list;
 }
 function titles(r){
@@ -124,7 +124,9 @@ $("tabs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)
   tab=b.dataset.tab;shown=30;document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===b));render();});
 $("industries").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
   industry=b.dataset.ind;shown=30;document.querySelectorAll("#industries button").forEach(x=>x.classList.toggle("on",x===b));render();});
-["q","verdict","maintained","sort"].forEach(id=>$(id).addEventListener("input",()=>{shown=30;render();}));
+let searchTimer=null;
+["q","verdict","maintained","sort"].forEach(id=>$(id).addEventListener("input",()=>{shown=30;
+  if(id==="q"){clearTimeout(searchTimer);searchTimer=setTimeout(render,120);}else render();}));
 $("more").addEventListener("click",()=>{shown+=30;render();});
 $("modalClose").addEventListener("click",()=>$("modal").hidden=true);
 $("modal").addEventListener("click",e=>{if(e.target.id==="modal")$("modal").hidden=true;});

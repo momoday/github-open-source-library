@@ -13,7 +13,7 @@
 - **今日最值得分享 TOP5**：从热榜里挑出最值得写的 5 个，还告诉你为什么
 - **今日热榜**：GitHub 当天最热的项目
 - **最新开源**：最近 7 天刚发布、星星涨得最快的项目
-- **项目库**：按 10 个行业分好的项目快照，可以搜、可以筛
+- **项目库**：5000 星以上的项目全量收录（13,755 个），按 10 个行业分好，可以搜、可以筛；本地生活/门店这类稀缺行业还低门槛补了头部项目
 - **我的选题池**：你点收藏、待写的项目都收在这里
 
 每个项目都标了判断：**能卖钱**（能装给商家/团队收服务费）、**纯分享**（适合涨粉）、**避坑**（碰了容易出事，别带货）。协议旁边有红绿灯，点一下就知道能不能商用。
@@ -55,7 +55,7 @@ python3 -m http.server 8000
 python3 scripts/update-data.py
 ```
 
-它会去抓 GitHub 公开数据：今日热榜、最新开源、10 个行业各取头部项目，重新生成 `data.json`。不需要任何账号。
+它会去抓 GitHub 公开数据：今日热榜、最新开源、5000 星以上全部项目（约一万三千个，按星星区间分段抓，绕过搜索接口 1000 条上限），重新生成 `data.json`。不需要任何账号。没配 token 大约跑 20 分钟，配了约 7 分钟，脚本会自动等限流，不会硬刷。
 
 抓得太频繁会被 GitHub 限流。想提高限额，可以配一个自己的 GitHub token：
 
@@ -65,13 +65,13 @@ GITHUB_TOKEN=你的token python3 scripts/update-data.py
 
 token 在 GitHub 的 Settings → Developer settings → Personal access tokens 里生成，只需要只读权限。别把 token 写进代码或传到仓库里。
 
-想让它每天自动更新，可以用 GitHub Actions 定时跑这个脚本再提交，自己加个 workflow 就行，或者让你的 AI 帮你加。
+仓库已经带了 GitHub Actions 每日自动刷新（`.github/workflows/update-data.yml`）：每天北京时间 09:30 自动抓数据、更新 `data.json` 并提交，你什么都不用管。想立刻刷一次，去仓库 Actions 页面点 Run workflow。Fork 的仓库记得在 Actions 页面点一下启用。
 
 ## 怎么让 Codex / Claude Code 改
 
 把仓库地址发给 Codex 或 Claude Code，或者在仓库目录里打开它们，直接说人话就行，比如：
 
-- 「帮我把项目库扩到每个行业 200 个」
+- 「帮我把项目库门槛降到 1000 星」
 - 「搜索框加上按星星数筛选」
 - 「把界面改成浅色」
 - 「给每个项目补上大白话说明，写进 data/overrides.json」
@@ -97,7 +97,8 @@ AI工具、电商/跨境、找工作/职场、财务/记账、内容创作/自�
 - `index.html` / `style.css` / `app.js`：页面本身，纯静态，无构建步骤
 - `data.json`：项目数据快照
 - `data/overrides.json`：人工补的大白话说明和判断，刷新数据时不会被冲掉
-- `scripts/update-data.py`：刷新数据的脚本
+- `scripts/update-data.py`：刷新数据的脚本（5000 星以上全量，分段抓取）
+- `.github/workflows/update-data.yml`：每天自动刷新数据的 GitHub Actions
 - `AGENTS.md` / `CLAUDE.md`：给 AI 编程助手看的说明
 
 ## 协议
