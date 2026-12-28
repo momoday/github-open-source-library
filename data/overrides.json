@@ -1,1 +1,316 @@
-{"Thysrael/Horizon":{"industry":"AI工具","plain":"像雇了个秘书每天替你盯新闻，把重要消息整理成一份中英文日报。适合没时间刷新闻、又怕错过大事的普通人和做内容的人。","verdict":"纯分享","verdictReason":"更像个人用的看新闻神器，商家一般不会专门为这个掏钱，分享涨粉更合适。"},"alibaba/open-code-review":{"industry":"软件开发","plain":"像请了个严格的检查员，帮程序员逐行看写好的代码，能查多种语言，哪里容易出错、安全上有啥毛病就标出来。阿里内部大场面用过。","verdict":"变现文案","verdictReason":"软件公司团队天天要查代码，能帮他们装好、教顺手了收费。"},"chatwoot/chatwoot":{"industry":"电商/跨境","plain":"这是一套给商家和团队用的客服台，顾客在线聊天或发邮件来问，都能在一个地方接住和回复，像给店铺请了个全天候前台。它可以代替那些收费的在线客服系统，装到自己手里用。","verdict":"变现文案","verdictReason":"成套客服系统能装给商家和团队并收服务费，不过它用的是自定义协议，卖之前先把协议看清。"},"google/or-tools":{"industry":"软件开发","plain":"谷歌放出的一套运筹工具，大概是帮人把复杂安排算得更划算的。普通人先不用惦记，懂行的专业人士才会去研究。","verdict":"纯分享","verdictReason":"偏专业人士用的工具，普通商家买了也用不上。"},"opendatalab/MinerU":{"industry":"AI工具","plain":"它能把复杂的 PDF 和办公文件拆开整理，变成 AI 助手一眼就能看懂的干净内容，省得人手动复制粘贴还弄得乱七八糟。像请了个细心的资料整理员。","verdict":"变现文案","verdictReason":"很多公司都头疼让 AI 读文件这事，把它装给企业做资料整理，是能谈收费的。"},"sergebulaev/linkedin-skills":{"industry":"内容创作/自媒体","plain":"这是 12 个给 AI 助手用的技能包，帮你在领英上写出像真人写的帖子和评论，还能帮你排好发帖节奏。像雇了个懂职场社交的文案。","verdict":"纯分享","verdictReason":"技能包个人用着顺手，但很难包装成产品卖给商家，分享给职场人更合适。"},"twentyhq/twenty":{"industry":"电商/跨境","plain":"像给公司请了个管客户的管家，是 Salesforce 那类系统的替代选择，还专门为 AI 做了设计。需要管客户、跟进生意的团队能用。","verdict":"变现文案","verdictReason":"能装给团队管客户用，这类系统公司和商家愿意掏钱。"}}
+{
+ "Thysrael/Horizon": {
+  "industry": "AI工具",
+  "plain": "像雇了个秘书每天替你盯新闻，把重要消息整理成一份中英文日报。适合没时间刷新闻、又怕错过大事的普通人和做内容的人。",
+  "verdict": "纯分享",
+  "verdictReason": "更像个人用的看新闻神器，商家一般不会专门为这个掏钱，分享涨粉更合适。"
+ },
+ "alibaba/open-code-review": {
+  "industry": "软件开发",
+  "plain": "像请了个严格的检查员，帮程序员逐行看写好的代码，能查多种语言，哪里容易出错、安全上有啥毛病就标出来。阿里内部大场面用过。",
+  "verdict": "变现文案",
+  "verdictReason": "软件公司团队天天要查代码，能帮他们装好、教顺手了收费。"
+ },
+ "chatwoot/chatwoot": {
+  "industry": "电商/跨境",
+  "plain": "这是一套给商家和团队用的客服台，顾客在线聊天或发邮件来问，都能在一个地方接住和回复，像给店铺请了个全天候前台。它可以代替那些收费的在线客服系统，装到自己手里用。",
+  "verdict": "变现文案",
+  "verdictReason": "成套客服系统能装给商家和团队并收服务费，不过它用的是自定义协议，卖之前先把协议看清。"
+ },
+ "google/or-tools": {
+  "industry": "软件开发",
+  "plain": "谷歌放出的一套运筹工具，大概是帮人把复杂安排算得更划算的。普通人先不用惦记，懂行的专业人士才会去研究。",
+  "verdict": "纯分享",
+  "verdictReason": "偏专业人士用的工具，普通商家买了也用不上。"
+ },
+ "opendatalab/MinerU": {
+  "industry": "AI工具",
+  "plain": "它能把复杂的 PDF 和办公文件拆开整理，变成 AI 助手一眼就能看懂的干净内容，省得人手动复制粘贴还弄得乱七八糟。像请了个细心的资料整理员。",
+  "verdict": "变现文案",
+  "verdictReason": "很多公司都头疼让 AI 读文件这事，把它装给企业做资料整理，是能谈收费的。"
+ },
+ "sergebulaev/linkedin-skills": {
+  "industry": "内容创作/自媒体",
+  "plain": "这是 12 个给 AI 助手用的技能包，帮你在领英上写出像真人写的帖子和评论，还能帮你排好发帖节奏。像雇了个懂职场社交的文案。",
+  "verdict": "纯分享",
+  "verdictReason": "技能包个人用着顺手，但很难包装成产品卖给商家，分享给职场人更合适。"
+ },
+ "twentyhq/twenty": {
+  "industry": "电商/跨境",
+  "plain": "像给公司请了个管客户的管家，是 Salesforce 那类系统的替代选择，还专门为 AI 做了设计。需要管客户、跟进生意的团队能用。",
+  "verdict": "变现文案",
+  "verdictReason": "能装给团队管客户用，这类系统公司和商家愿意掏钱。"
+ },
+ "codecrafters-io/build-your-own-x": {
+  "plain": "教你从零亲手造一遍 Redis、Git 这类常用工具的教程合集，像拆开电器看里面怎么工作。想真正搞懂原理的程序员适合。"
+ },
+ "sindresorhus/awesome": {
+  "plain": "一个总目录，里面全是各行各业的精选清单链接，找工具、找资料先来这翻。适合纯分享，本身不是能卖的软件。"
+ },
+ "public-apis/public-apis": {
+  "plain": "免费接口大清单，天气、汇率、新闻这类数据去哪免费拿，都列好了。做小工具、做网站的人收藏它省事。"
+ },
+ "freeCodeCamp/freeCodeCamp": {
+  "plain": "免费学编程的整套课程，从数学到写代码一步步来，全球很多人靠它转行。适合分享给想学编程的人。"
+ },
+ "EbookFoundation/free-programming-books": {
+  "plain": "免费编程书大合集，各种语言、各种水平的书都有链接。学生和自学者收藏一份慢慢看。"
+ },
+ "openclaw/openclaw": {
+  "plain": "一个能真正动手干活的 AI 助手，装在自己电脑上帮你处理各种任务。最近很火，适合写实测分享。"
+ },
+ "donnemartin/system-design-primer": {
+  "plain": "教你怎么设计大网站、大系统的教材，还带面试题和记忆卡片。准备技术面试的人必看。"
+ },
+ "nilbuild/developer-roadmap": {
+  "plain": "程序员成长路线图，前端、后端、运维每条路该学什么都画好了。适合分享给刚入行的人。"
+ },
+ "jwasham/coding-interview-university": {
+  "plain": "一份完整的自学计划，照着学能达到大厂软件工程师的面试水平。适合分享给准备跳槽的程序员。"
+ },
+ "mattpocock/skills": {
+  "plain": "给 AI 编程助手用的技能包，让它写代码更像有经验的工程师。玩 AI 编程的人可以试。"
+ },
+ "awesome-selfhosted/awesome-selfhosted": {
+  "plain": "能装在自己服务器上的免费软件清单，网盘、相册、记账什么都有。想自己搭服务的先来这挑。"
+ },
+ "obra/superpowers": {
+  "plain": "给 AI 编程助手立规矩的一套方法，让它干活更有条理、少出错。重度用 AI 写代码的人适合。"
+ },
+ "vinta/awesome-python": {
+  "plain": "Python 工具精选清单，想干什么事该用哪个库，一查就有。写 Python 的人收藏它。"
+ },
+ "practical-tutorials/project-based-learning": {
+  "plain": "靠做项目学编程的教程清单，边做边学，不用光看理论。适合分享给新手。"
+ },
+ "996icu/996.ICU": {
+  "plain": "程序员抗议 996 加班的仓库，本身没软件功能，是个态度和话题。适合聊职场话题时提。"
+ },
+ "NousResearch/hermes-agent": {
+  "plain": "会随使用成长的 AI 智能体。适合智能体话题分享。"
+ },
+ "trimstray/the-book-of-secret-knowledge": {
+  "plain": "程序员的秘密武器合集，各种清单、手册、速查表、工具链接一大堆。适合收藏慢慢翻。"
+ },
+ "torvalds/linux": {
+  "plain": "Linux 系统的源代码本尊，全球服务器和安卓手机的底子都在这。普通人不用装，了解一下就行。"
+ },
+ "react/react": {
+  "plain": "做网页界面的主流工具，Meta 出的，很多大网站都用它。程序员用的，普通人看个热闹。"
+ },
+ "anomalyco/opencode": {
+  "plain": "开源的 AI 编程助手，在终端里帮你写代码、改代码。想试 AI 编程又不想付费的人可以看看。"
+ },
+ "TheAlgorithms/Python": {
+  "plain": "用 Python 把各种算法都实现了一遍，带讲解。学算法、准备面试的人适合。"
+ },
+ "firecrawl/firecrawl": {
+  "plain": "帮 AI 抓网页内容的工具，把网页整理成 AI 能读懂的样子。做 AI 应用、做数据采集的团队用得上。"
+ },
+ "yt-dlp/yt-dlp": {
+  "plain": "下载网络视频的命令行工具，支持很多网站。自己保存视频方便，但下载别人内容要注意版权，别拿去商用。",
+  "industry": "内容创作/自媒体"
+ },
+ "n8n-io/n8n": {
+  "plain": "把各种软件串起来自动干活的平台，比如新订单自动发消息、自动记表。能装给商家和团队做自动化，收部署和维护费；协议是 fair-code，商用前看清条款。",
+  "verdict": "变现文案",
+  "verdictReason": "自动化平台能装给商家团队串业务流程，收部署维护费；fair-code 协议，商用前看清条款。"
+ },
+ "ossu/computer-science": {
+  "plain": "免费自学计算机本科课程的完整路线，照着学等于读了个计算机专业。适合分享给想转行的人。"
+ },
+ "anthropics/skills": {
+  "plain": "Anthropic 官方放出的 AI 技能包合集，给 AI 助手加各种本事。玩 AI 助手的人值得翻一翻。"
+ },
+ "vuejs/vue": {
+  "plain": "做网页界面的工具，国内很多公司在用，上手相对简单。程序员用的框架。"
+ },
+ "microsoft/markitdown": {
+  "plain": "微软出的小工具，把 Word、PDF、Excel 等文件转成 AI 好读的格式。经常喂文件给 AI 的人省事。"
+ },
+ "avelino/awesome-go": {
+  "plain": "Go 语言工具精选清单，框架、库、软件都分好类了。写 Go 的人收藏。"
+ },
+ "tensorflow/tensorflow": {
+  "plain": "谷歌的机器学习框架，训练 AI 模型用的老牌工具。专业人士用的，普通人了解即可。"
+ },
+ "521xueweihan/HelloGitHub": {
+  "plain": "中文的开源项目推荐，每期挑有趣、适合新手的项目介绍。适合分享给刚接触 GitHub 的人。"
+ },
+ "trekhleb/javascript-algorithms": {
+  "plain": "用 JavaScript 讲算法和数据结构，带讲解和延伸阅读。学前端、准备面试的人适合。"
+ },
+ "microsoft/vscode": {
+  "plain": "微软的免费代码编辑器，程序员几乎人手一个。适合分享给刚学编程的人。"
+ },
+ "ohmyzsh/ohmyzsh": {
+  "plain": "让终端更好用更好看的配置包，程序员装了都说顺手。适合纯分享。"
+ },
+ "ollama/ollama": {
+  "plain": "在自己电脑上跑大模型最简单的办法，一条命令就能和 AI 聊天，不用联网不用付费。适合写本地 AI 实测。"
+ },
+ "Significant-Gravitas/AutoGPT": {
+  "plain": "老牌 AI 智能体，让 AI 自己拆任务、自己一步步干。适合写 AI 智能体话题分享。"
+ },
+ "jackfrued/Python-100-Days": {
+  "plain": "中文 Python 入门教程，100 天从新手到能干活。适合分享给想学 Python 的人。"
+ },
+ "CyC2018/CS-Notes": {
+  "plain": "中文技术面试宝典，算法、操作系统、网络、系统设计都整理好了。准备面试的程序员必收藏。"
+ },
+ "getify/You-Dont-Know-JS": {
+  "plain": "一套讲透 JavaScript 的书，免费在线看。前端程序员进阶适合。"
+ },
+ "flutter/flutter": {
+  "plain": "谷歌的跨平台做 App 工具，一套代码同时出安卓和苹果版。做 App 的团队用。"
+ },
+ "f/prompts.chat": {
+  "plain": "提示词大合集，各种场景的 AI 提问模板都有，社区共创。适合分享给天天用 AI 的人。"
+ },
+ "github/gitignore": {
+  "plain": "各种项目该忽略哪些文件的模板合集，程序员新建项目先抄一份。纯工具分享。"
+ },
+ "twbs/bootstrap": {
+  "plain": "老牌网页界面框架，按钮、表格、布局现成的，搭网站快。程序员用的。"
+ },
+ "huggingface/transformers": {
+  "plain": "跑大模型的主流工具库，文本、图片、语音模型都能加载。AI 开发者用的。"
+ },
+ "Graphify-Labs/graphify": {
+  "plain": "把代码、文档、PDF 整理成能查询的知识图谱，方便 AI 和人一起查。团队知识管理能用上。"
+ },
+ "AUTOMATIC1111/stable-diffusion-webui": {
+  "plain": "在自己电脑上用 AI 画图的老牌界面，插件多、教程多。适合写 AI 画图实测。"
+ },
+ "langgenius/dify": {
+  "plain": "搭 AI 应用的平台，客服机器人、知识库问答拖拖拽拽就能做。能装给企业做内部 AI 助手，收部署和培训费。",
+  "verdict": "变现文案",
+  "verdictReason": "能给企业搭 AI 客服和知识库，收部署培训费；协议有附加条件，卖之前看清。"
+ },
+ "jlevy/the-art-of-command-line": {
+  "plain": "一页纸讲完命令行精华，程序员速查手册。适合收藏分享。"
+ },
+ "open-webui/open-webui": {
+  "plain": "给本地大模型配的聊天界面，长得像 ChatGPT，装自己服务器上全家用。适合写本地 AI 分享。"
+ },
+ "anthropics/claude-code": {
+  "plain": "Anthropic 的 AI 编程工具，在终端里理解你的代码、帮你写和改。AI 编程圈的热门，适合实测分享。"
+ },
+ "Snailclimb/JavaGuide": {
+  "plain": "中文 Java 面试和后端学习指南，从面试题到系统设计都有。准备 Java 面试的人收藏。"
+ },
+ "Genymobile/scrcpy": {
+  "plain": "把安卓手机屏幕投到电脑上还能用鼠标操作，免费无广告。做演示、录教程的人方便。"
+ },
+ "langflow-ai/langflow": {
+  "plain": "拖拽式搭 AI 智能体和工作流的工具，不用写多少代码。想给客户做 AI 流程的可以研究。"
+ },
+ "Comfy-Org/ComfyUI": {
+  "plain": "节点式 AI 画图工具，像搭积木一样拼出画图流程，高手都在用。适合写 AI 画图进阶分享。"
+ },
+ "langchain-ai/langchain": {
+  "plain": "做 AI 应用的主流开发框架，把大模型和各种工具串起来。AI 开发者用的。"
+ },
+ "harry0703/MoneyPrinterTurbo": {
+  "plain": "给个主题或关键词，自动生成带配音字幕的短视频。做短视频批量生产的人适合实测。",
+  "industry": "内容创作/自媒体"
+ },
+ "Shubhamsaboo/awesome-llm-apps": {
+  "plain": "100 多个现成的 AI 应用例子，智能体、知识库问答都有源码。想学做 AI 应用的人照着改。"
+ },
+ "iptv-org/iptv": {
+  "plain": "全球公开 IPTV 频道链接合集。注意版权和地区限制，别拿来卖钱或商用。",
+  "verdict": "避坑",
+  "verdictReason": "频道链接涉及版权和地区限制，别拿来卖钱带货，容易出事。"
+ },
+ "ripienaar/free-for-dev": {
+  "plain": "对开发者免费的服务清单，云服务器、数据库、监控哪些有免费额度都列了。独立开发者省钱必备。"
+ },
+ "x1xhlol/system-prompts-and-models-of-ai-tools": {
+  "plain": "收集各家 AI 工具的系统提示词。来路和版权都敏感，只能看看原理，别商用别带货。",
+  "verdict": "避坑",
+  "verdictReason": "收集别家系统提示词，来路版权敏感，只能看原理，别商用。"
+ },
+ "yangshun/tech-interview-handbook": {
+  "plain": "英文技术面试手册，算法、简历、谈薪都讲。准备去外企面试的人适合。"
+ },
+ "vercel/next.js": {
+  "plain": "做网站的主流框架，React 的最佳搭档，很多大站用它。程序员用的。"
+ },
+ "microsoft/PowerToys": {
+  "plain": "微软官方的 Windows 小工具合集，分屏、批量改名、取色都有。适合分享给办公人群。"
+ },
+ "ytdl-org/youtube-dl": {
+  "plain": "老牌视频下载工具，yt-dlp 的前辈。注意版权，别商用。"
+ },
+ "ggml-org/llama.cpp": {
+  "plain": "让大模型在普通电脑甚至手机上跑起来的底层工具，很多本地 AI 软件靠它。专业人士用的。"
+ },
+ "openai/codex": {
+  "plain": "OpenAI 的 AI 编程助手，在终端里帮你写代码。适合和 Claude Code 对比着写实测。"
+ },
+ "golang/go": {
+  "plain": "Go 编程语言本尊，谷歌出的，写服务器程序很流行。程序员用的。"
+ },
+ "excalidraw/excalidraw": {
+  "plain": "手绘风在线白板，画流程图、草图特别顺手，能自己部署。团队协作、做课件都用得上。",
+  "industry": "内容创作/自媒体"
+ },
+ "rustdesk/rustdesk": {
+  "plain": "开源远程桌面，替代 TeamViewer，能装自己服务器上。能给企业做远程支持方案，收部署维护费。",
+  "verdict": "变现文案",
+  "verdictReason": "远程桌面能给企业做自建方案，收部署维护费，替代付费软件。"
+ },
+ "labuladong/fucking-algorithm": {
+  "plain": "中文刷题宝典，把 LeetCode 题目按套路讲透。准备算法面试的人收藏。"
+ },
+ "krahets/hello-algo": {
+  "plain": "动画图解的算法教程，中文友好，代码能一键运行。适合分享给学算法的新手。"
+ },
+ "shadcn-ui/ui": {
+  "plain": "现在很火的网页组件库，按钮、弹窗、表格都好看又能改。做网站的人用。"
+ },
+ "Chalarangelo/30-seconds-of-code": {
+  "plain": "短小精悍的代码片段合集，每天看几个涨功力。适合程序员纯分享。"
+ },
+ "earendil-works/pi": {
+  "plain": "AI 智能体开发工具包，给开发者搭自己的 AI 助手用。专业人士研究。"
+ },
+ "kubernetes/kubernetes": {
+  "plain": "管理一大堆服务器容器的系统，大公司都在用。运维专业人士用的，普通人了解即可。"
+ },
+ "react/react-native": {
+  "plain": "用 React 写手机 App 的框架，一套代码出安卓苹果。做 App 的团队用。"
+ },
+ "addyosmani/agent-skills": {
+  "plain": "给 AI 编程助手用的生产级技能包，让它写代码更靠谱。重度 AI 编程用户适合。"
+ },
+ "microsoft/generative-ai-for-beginners": {
+  "plain": "微软的生成式 AI 入门课，21 节课带你上手。适合分享给想学 AI 的新手。"
+ },
+ "electron/electron": {
+  "plain": "用网页技术做桌面软件的框架，VS Code 就是它做的。程序员用的。"
+ },
+ "immich-app/immich": {
+  "plain": "装在自己服务器上的相册，替代 iCloud 和谷歌相册，照片自己保管。适合写家庭数据自主分享。",
+  "industry": "其他/新奇"
+ },
+ "browser-use/browser-use": {
+  "plain": "让 AI 智能体自己操作浏览器上网干活的工具。做 AI 自动化的团队研究。"
+ },
+ "thedotmack/claude-mem": {
+  "plain": "给 AI 编程助手加长期记忆，跨会话记住你项目的事。重度用户适合试。"
+ },
+ "mrdoob/three.js": {
+  "plain": "在网页里做 3D 效果的主流工具，很多酷炫网站靠它。前端程序员用的。"
+ },
+ "deepseek-ai/deepseek-harness": {
+  "plain": "DeepSeek 的智能体框架，号称一切皆插件。适合写国产 AI 工具实测。"
+ },
+ "affaan-m/ECC": {
+  "plain": "优化 AI 智能体表现的系统，管技能、记忆和安全。玩智能体的进阶用户研究。"
+ },
+ "msitarzewski/agency-agents": {
+  "plain": "一整套 AI 员工角色包，前端、运营、客服各种岗位的 AI 人设都有。想组 AI 团队的人可以试。"
+ }
+}
