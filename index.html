@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub 开源项目库 — 选题工作台</title>
+<meta name="description" content="把 GitHub 热门开源项目按 10 个行业分好，用大白话讲清是干嘛的、能不能卖钱，帮你挑选题。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>GitHub 开源项目库</h1>
+  <p class="sub">热门项目按行业分好，大白话讲清干嘛的、能不能卖钱。挑选题不用再去 GitHub 大海捞针。</p>
+  <p class="meta" id="meta"></p>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-tab="picks" class="on">今日最值得分享 TOP5</button>
+  <button data-tab="trending">今日热榜</button>
+  <button data-tab="latest">最新开源</button>
+  <button data-tab="library">项目库</button>
+  <button data-tab="pool">我的选题池 <span id="poolCount"></span></button>
+</nav>
+<section class="controls" id="controls">
+  <input id="q" type="search" placeholder="搜项目：中文、英文都行，比如 客服 / crm / 记账">
+  <div class="chips" id="industries"></div>
+  <div class="row">
+    <label>判断
+      <select id="verdict">
+        <option value="">全部</option>
+        <option value="变现文案">能卖钱</option>
+        <option value="纯分享">纯分享</option>
+        <option value="避坑">避坑</option>
+      </select>
+    </label>
+    <label>维护情况
+      <select id="maintained">
+        <option value="all">全部</option>
+        <option value="month">近 1 个月更新</option>
+        <option value="quarter">近 3 个月更新</option>
+        <option value="half">近半年更新</option>
+        <option value="year">近 1 年更新</option>
+        <option value="stale">停更超 1 年</option>
+      </select>
+    </label>
+    <label>排序
+      <select id="sort">
+        <option value="recommended">综合推荐</option>
+        <option value="stars">星星最多</option>
+        <option value="newest">最新创建</option>
+        <option value="maintained">最近更新</option>
+      </select>
+    </label>
+  </div>
+</section>
+<main>
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+  <button id="more" class="more" hidden>加载更多</button>
+  <p class="empty" id="empty" hidden></p>
+</main>
+<footer>
+  <p>数据来自 GitHub 公开数据。收藏、待写等标记只存在你自己浏览器里，不上传、不共享。协议能不能商用以项目仓库的 LICENSE 为准，卖之前自己看清。</p>
+</footer>
+<div class="modal" id="modal" hidden>
+  <div class="modal-box">
+    <button class="close" id="modalClose">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>
